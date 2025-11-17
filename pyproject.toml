@@ -1,0 +1,17 @@
+[project]
+name = "atv1-arq"
+version = "0.1.0"
+description = "Simulação de arquitetura de microserviços com FastAPI"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.121.2",
+    "httpx>=0.28.1",
+    "uvicorn>=0.38.0",
+]
+
+[project.scripts]
+users = "users_service:app"
+orders = "orders_service:app"
+billing = "billing_service:app"
+gateway = "gateway_service:app"
+ui = "ui_service:app"
